@@ -1,7 +1,16 @@
-import React from "react";
+import { cn } from "@/lib/utils";
+import { ReactNode } from "react";
 
-const Container = () => {
-  return <div className="max-w-[1500px]">Container</div>;
+const Container = ({
+  children,
+  className,
+}: {
+  children: ReactNode;
+  className?: string;
+}) => {
+  return (
+    <div className={cn("max-w-[1500px] mx-auto", className)}>{children}</div>
+  );
 };
 
 export default Container;
