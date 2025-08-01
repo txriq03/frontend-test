@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Un.titled Front End Developer test project
 
-## Getting Started
+## Objectives
 
-First, run the development server:
+- Recreate the following design as closely as possible:
+  - [page design](assets/img/design.png)
+  - [popup modal design](assets/img/design-modal.png)
+- Clone this repo, and when you've finished zip it up and email to the email address provided by HR (please leave all working files, but remove node_modules if you have it!)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Spec
+
+- The header should be sticky.
+- The header, banner image & footer should be full bleed.
+- Other content should have a max column width of 1500px.
+- Links don't need to go anywhere. You can provide example markup.
+- The map overlay should be triggered when clicking on the `View map` button.
+
+## Assets
+
+- Images/icons are stored in the `assets` folder.
+- Fonts can be found [here](https://fonts.google.com/specimen/Poppins).
+- Map embed code:
+
+```html
+<iframe
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1615.9254597722654!2d-1.1339286902650432!3d52.63915745447631!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xb7314784b68c14c0!2sUn.titled!5e0!3m2!1sen!2suk!4v1575994684235!5m2!1sen!2suk"
+  width="600"
+  height="450"
+  frameborder="0"
+  style="border:0;"
+  allowfullscreen=""
+></iframe>
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Technology
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Use whatever technology you feel comfortable with (recommended `scss`/`sass`, `ES6`, `Gulp`/`Webpack`, `react`).
+- The page must be responsive (at a minimum small mobile screens & average laptop sized screens).
+- Minimum browser requirements are Edge, Chrome (latest), Firefox (latest).
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Hints
 
-## Learn More
+- DON'T use AI.
+- Track your work using git.
+- Think of this page as being part of a larger site, so your code should be reusable where logical.
+- Use common best practices wherever possible.
+- Keep accessibility in mind.
+- Make the page as performant as you can.
+- SEO is very important.
+- Use the full extent of your capabilities to impress us and stand out!
 
-To learn more about Next.js, take a look at the following resources:
+#### Legal
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- The assets and design included in this repo are to be used only for the purposes of this exercise and may not be used in any form for other projects without prior written consent.
+- The code you write is yours to do with as you please.
