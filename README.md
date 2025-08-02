@@ -2,7 +2,7 @@
 
 ## Instructions
 
-Ths is a NextJS application. You should be able to run the program by first installing dependencies, `npm install` and then running `npm run dev` (for development mode). Alternatively, you can run `npm run build` and then `npm run start` to run the production build after installing the dependencies.
+Ths is a NextJS application. You should be able to run the program by first installing dependencies, `npm install` and then running `npm run dev` (for development mode). Alternatively, you can run `npm run build` and then `npm run start` to run the production build after installing the dependencies. Program should run on port 3000.
 
 ## Techstack
 
