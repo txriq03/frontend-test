@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Poppins } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 
 const poppins = Poppins({
   weight: ["100", "300", "400", "500", "700", "800", "900"],
@@ -23,7 +24,8 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${poppins.variable} antialiased font-main`}>
         <Navbar />
-        {children}
+        <main>{children}</main>
+        <Footer />
       </body>
     </html>
   );

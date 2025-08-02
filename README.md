@@ -1,5 +1,43 @@
 # Un.titled Front End Developer test project
 
+## Instructions
+
+Ths is a NextJS application. You should be able to run the program by running npm run dev (for development mode), or npm run build.
+
+## Techstack
+
+The technologies used were:
+
+- TailwindCSS for styling
+- NextJS (React meta-framework) for SSR and better SEO
+- Turbopack (Webpack variant provided by NextJS)
+- ES6
+
+## Specs completed
+
+| Task                                               | Completed? |
+| -------------------------------------------------- | ---------- |
+| Sticky header (navbar)                             | ✔️         |
+| Header, banner image and footer is full bleed      | ✔️         |
+| Other content has a max column width of 1500px     | ✔️         |
+| Map overlay shows after clicking "View Map" button | ✔️         |
+| Content is fully responsive                        | ✔️         |
+
+## Accessibility practices
+
+| Task                                                       | Completed? |
+| ---------------------------------------------------------- | ---------- |
+| Use semantic HTML                                          | ✔️         |
+| Keyboard navigation for interactable elements like buttons | ✔️         |
+| Labels for images                                          | ✔️         |
+| Responsive zoom support                                    | ✔️         |
+
+## Issues encountered
+
+Unfortunately, I could not complete the footer as the "Cloudfy" image was not provided in assets. SVGs format also prevented me from using them as React components to change the colour, so I used the invert css attribute to change it from black to white.
+
+---
+
 ## Objectives
 
 - Recreate the following design as closely as possible:

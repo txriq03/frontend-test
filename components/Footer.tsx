@@ -5,7 +5,7 @@ import { socialLinks } from "@/lib/data";
 
 const Footer = () => {
   return (
-    <footer className="bg-black text-white py-10">
+    <footer className="bg-black text-white py-10 mt-10">
       <Container className="flex flex-col md:flex-row gap-10">
         <div className="flex flex-col justify-between gap-10 flex-1/2">
           <div>

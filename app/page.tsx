@@ -14,7 +14,6 @@ export default function Home() {
         <OurStory className="pt-7" />
         <ExclusiveOffer />
         <OurStory variant="map" />
-        <Footer />
       </div>
     </>
   );
