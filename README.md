@@ -2,7 +2,7 @@
 
 ## Instructions
 
-Ths is a NextJS application. You should be able to run the program by running npm run dev (for development mode), or npm run build.
+Ths is a NextJS application. You should be able to run the program by first installing dependencies, `npm install` and then running `npm run dev` (for development mode). Alternatively, you can run `npm run build` and then `npm run start` to run the production build after installing the dependencies.
 
 ## Techstack
 
