@@ -1,9 +1,11 @@
 "use client";
-import Container from "./Container";
+import Container from "./ui/Container";
 import { Image } from "@heroui/image";
 import CustomButton from "./ui/CustomButton";
 import useIsMobile from "@/hooks/useIsMobile";
 import { socialLinks } from "@/lib/data";
+import { useDisclosure } from "@heroui/modal";
+import MapModal from "./MapModal";
 
 type Variant = "socials" | "map";
 
@@ -14,6 +16,8 @@ interface OurStoryProps {
 
 const OurStory = ({ variant = "socials", className }: OurStoryProps) => {
   const isMobile = useIsMobile();
+
+  const { isOpen, onOpen, onOpenChange } = useDisclosure(); // Used to control the Map Modal
   return (
     <section className={className}>
       <Container className="flex flex-col sm:flex-row w-full gap-3">
@@ -38,7 +42,14 @@ const OurStory = ({ variant = "socials", className }: OurStoryProps) => {
               </div>
             </div>
           ) : (
-            <CustomButton size={isMobile ? "sm" : "md"}>View Map</CustomButton>
+            <>
+              <CustomButton size={isMobile ? "sm" : "md"} onPress={onOpen}>
+                View Map
+              </CustomButton>
+
+              {/* Map Modal  */}
+              <MapModal isOpen={isOpen} onOpenChange={onOpenChange} />
+            </>
           )}
         </div>
 

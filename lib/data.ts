@@ -30,7 +30,6 @@ type MenuItem = {
   name: string;
   href: string;
 };
-
 export const menuItems: MenuItem[] = [
   {
     name: "Menu",
@@ -43,5 +42,33 @@ export const menuItems: MenuItem[] = [
   {
     name: "Find Us",
     href: "#",
+  },
+];
+
+type MenuOption = {
+  name: string;
+  imageUrl: string;
+  description: string;
+  showButton?: boolean;
+};
+export const menuOptions: MenuOption[] = [
+  {
+    name: "Pizza",
+    imageUrl: "/assets/img/apizzaimage.jpg",
+    description:
+      "Tomato sauce, mozzarella, hot dog, caramelised onions, red onions and french's mustard drizzle.",
+  },
+  {
+    name: "Drinks",
+    imageUrl: "/assets/img/bpizzaimage.jpg",
+    description:
+      "Mozzarella, BBQ jackfruit, peppers, red onions, sweetcorn and a BBQ drizzle.",
+    showButton: true,
+  },
+  {
+    name: "Calzone",
+    imageUrl: "/assets/img/apizzaimage.jpg",
+    description:
+      "Tomato sauce, mozzarella, hot dog, caramelised onions, red onions and french's mustard drizzle.",
   },
 ];

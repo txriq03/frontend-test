@@ -4,8 +4,8 @@ const {heroui} = require("@heroui/theme");
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: [
-    "./node_modules/@heroui/theme/dist/components/(button|image|navbar|ripple|spinner).js",
-  ],
+    "./node_modules/@heroui/theme/dist/components/(button|image|modal|navbar|ripple|spinner).js"
+],
   theme: {
     extend: {},
   },

@@ -1,6 +1,7 @@
 import { Button } from "@heroui/button";
 import { Image } from "@heroui/image";
 import React from "react";
+import CustomButton from "./ui/CustomButton";
 
 interface MenuCardProps {
   imageUrl: string;
@@ -33,14 +34,9 @@ const MenuCard = ({
         </p>
 
         {showButton && (
-          <Button
-            variant="bordered"
-            radius="none"
-            size="sm"
-            className="font-bold align-left mb-2 border-neutral-500"
-          >
+          <CustomButton size="sm" className="mb-2">
             Full article
-          </Button>
+          </CustomButton>
         )}
       </div>
     </div>
