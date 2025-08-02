@@ -72,3 +72,5 @@ export const menuOptions: MenuOption[] = [
       "Tomato sauce, mozzarella, hot dog, caramelised onions, red onions and french's mustard drizzle.",
   },
 ];
+
+export const tabs = ["Pizza", "Calzone", "Dessert", "Drinks"];

@@ -1,6 +1,6 @@
 import React from "react";
 import MenuCard from "./MenuCard";
-import { menuOptions } from "@/lib/data";
+import { menuOptions, tabs } from "@/lib/data";
 import CustomButton from "./ui/CustomButton";
 
 const Menu = () => {
@@ -10,18 +10,11 @@ const Menu = () => {
 
       {/* Tabs */}
       <div className="flex gap-3 md:gap-7 flex-wrap justify-center">
-        <CustomButton size="sm" className="border-[1px]">
-          Pizza
-        </CustomButton>
-        <CustomButton size="sm" className="border-[1px]">
-          Calzone
-        </CustomButton>
-        <CustomButton size="sm" className="border-[1px]">
-          Dessert
-        </CustomButton>
-        <CustomButton size="sm" className="border-[1px]">
-          Drinks
-        </CustomButton>
+        {tabs.map((tab: string) => (
+          <CustomButton size="sm" className="border-[1px]" key={tab}>
+            {tab}
+          </CustomButton>
+        ))}
       </div>
 
       {/* Menu Cards */}
