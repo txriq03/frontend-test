@@ -1,5 +1,6 @@
 import Container from "@/components/Container";
 import ExclusiveOffer from "@/components/ExclusiveOffer";
+import Footer from "@/components/Footer";
 import Hero from "@/components/Hero";
 import Menu from "@/components/Menu";
 import OurStory from "@/components/OurStory";
@@ -9,10 +10,14 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <Menu />
-      <OurStory />
-      <ExclusiveOffer />
-      <OurStory variant="map" />
+
+      <div className="space-y-7">
+        <Menu />
+        <OurStory className="pt-7" />
+        <ExclusiveOffer />
+        <OurStory variant="map" />
+        <Footer />
+      </div>
     </>
   );
 }

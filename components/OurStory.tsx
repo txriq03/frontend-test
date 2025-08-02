@@ -10,16 +10,17 @@ type Variant = "socials" | "map";
 
 interface OurStoryProps {
   variant?: Variant;
+  className?: string;
 }
 
-const OurStory = ({ variant = "socials" }: OurStoryProps) => {
+const OurStory = ({ variant = "socials", className }: OurStoryProps) => {
   const isMobile = useIsMobile();
   return (
-    <section className="pt-15 pb-10">
+    <section className={className}>
       <Container className="flex flex-col sm:flex-row w-full gap-3">
         {/* Text */}
         <div className="flex-1/2 w-full space-y-5">
-          <h2 className=" text-[1.5rem] sm:text-[1.5rem] md:text-[2rem] lg:text-[3rem] font-bold pt-10">
+          <h2 className=" text-[1.5rem] sm:text-[1.5rem] md:text-[2rem] lg:text-[3rem] xl:text-[4rem] font-bold pt-10">
             OUR STORY
           </h2>
           <p className="text-[0.8rem] sm:text-sm lg:text-base">
