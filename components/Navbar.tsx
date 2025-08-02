@@ -1,3 +1,4 @@
+"use client";
 import { Button } from "@heroui/button";
 import { Image } from "@heroui/image";
 import {
@@ -21,7 +22,13 @@ const Navbar = () => {
       isBlurred={false}
     >
       <NavbarBrand>
-        <Image src={"/assets/svg/izza.svg"} width={70} radius="none" />
+        <Image
+          src={"/assets/svg/izza.svg"}
+          width={70}
+          radius="none"
+          className="invert"
+        />
+        {/* <Izza /> */}
       </NavbarBrand>
 
       <NavbarContent className="font-bold gap-6" justify="center">
