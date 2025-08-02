@@ -1,0 +1,58 @@
+"use client";
+import Container from "./Container";
+import { Image } from "@heroui/image";
+import CustomButton from "./ui/CustomButton";
+import useIsMobile from "@/hooks/useIsMobile";
+
+const socials = ["Twitter", "Instagram", "Facebook"];
+
+type Variant = "socials" | "map";
+
+interface OurStoryProps {
+  variant?: Variant;
+}
+
+const OurStory = ({ variant = "socials" }: OurStoryProps) => {
+  const isMobile = useIsMobile();
+  return (
+    <section className="pt-15 pb-10">
+      <Container className="flex flex-col sm:flex-row w-full gap-3">
+        {/* Text */}
+        <div className="flex-1/2 w-full space-y-5">
+          <h2 className=" text-[1.5rem] sm:text-[1.5rem] md:text-[2rem] lg:text-[3rem] font-bold pt-10">
+            OUR STORY
+          </h2>
+          <p className="text-[0.8rem] sm:text-sm lg:text-base">
+            Phasellus ultrices, masso vel commodo maximus, ex metus occumsan
+            ante, id maximus turpis augue id lacus. Nullam porttitor mauris nec
+            fermentum fermentum. Pellentesque habitant morbi.
+          </p>
+          {variant === "socials" ? (
+            <div className="flex flex-col gap-2 items-start">
+              <div className="inline-flex lg:flex-col gap-2 flex-wrap">
+                {socials.map((social: string) => (
+                  <CustomButton key={social} size={isMobile ? "sm" : "md"}>
+                    {social}
+                  </CustomButton>
+                ))}
+              </div>
+            </div>
+          ) : (
+            <CustomButton size={isMobile ? "sm" : "md"}>View Map</CustomButton>
+          )}
+        </div>
+
+        {/* Image */}
+        <div className="flex-1/2">
+          <Image
+            src={"/assets/img/asignpostimage.jpg"}
+            radius="none"
+            className="w-full"
+          />
+        </div>
+      </Container>
+    </section>
+  );
+};
+
+export default OurStory;
