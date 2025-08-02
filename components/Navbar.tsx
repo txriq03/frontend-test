@@ -1,4 +1,6 @@
 "use client";
+import useIsMobile from "@/hooks/useIsMobile";
+import { menuItems } from "@/lib/data";
 import { Button } from "@heroui/button";
 import { Image } from "@heroui/image";
 import {
@@ -6,12 +8,16 @@ import {
   Navbar as HeroBar,
   NavbarContent,
   NavbarItem,
+  NavbarMenu,
+  NavbarMenuItem,
+  NavbarMenuToggle,
 } from "@heroui/navbar";
 import Link from "next/link";
 import React from "react";
 import { FaPhoneAlt } from "react-icons/fa";
 
 const Navbar = () => {
+  const isMobile = useIsMobile();
   return (
     <HeroBar
       position="sticky"
@@ -21,26 +27,27 @@ const Navbar = () => {
       }}
       isBlurred={false}
     >
-      <NavbarBrand>
-        <Image
-          src={"/assets/svg/izza.svg"}
-          width={70}
-          radius="none"
-          className="invert"
-        />
-        {/* <Izza /> */}
-      </NavbarBrand>
+      <NavbarContent>
+        <NavbarMenuToggle className="sm:hidden" />
+        <NavbarBrand>
+          <Image
+            src={"/assets/svg/izza.svg"}
+            width={70}
+            radius="none"
+            className="invert"
+          />
+        </NavbarBrand>
+      </NavbarContent>
 
-      <NavbarContent className="font-bold gap-6" justify="center">
-        <NavbarItem>
-          <Link href="#">Menu</Link>
-        </NavbarItem>
-        <NavbarItem>
-          <Link href="#">Family</Link>
-        </NavbarItem>
-        <NavbarItem>
-          <Link href="#">Find Us</Link>
-        </NavbarItem>
+      <NavbarContent
+        className="font-bold gap-6 hidden sm:flex"
+        justify="center"
+      >
+        {menuItems.map((item) => (
+          <NavbarItem key={item.name}>
+            <Link href={item.href}>{item.name}</Link>
+          </NavbarItem>
+        ))}
       </NavbarContent>
 
       <NavbarContent justify="end">
@@ -49,11 +56,22 @@ const Navbar = () => {
           href="#"
           className="font-bold text-white"
           variant="light"
+          size={isMobile ? "sm" : "md"}
         >
           Contact Us
           <FaPhoneAlt />
         </Button>
       </NavbarContent>
+
+      <NavbarMenu className="bg-blend-saturation">
+        {menuItems.map((item, index) => (
+          <NavbarMenuItem key={`${item}-${index}`}>
+            <Link className="w-full" href="#">
+              {item.name}
+            </Link>
+          </NavbarMenuItem>
+        ))}
+      </NavbarMenu>
     </HeroBar>
   );
 };

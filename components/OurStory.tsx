@@ -3,8 +3,7 @@ import Container from "./Container";
 import { Image } from "@heroui/image";
 import CustomButton from "./ui/CustomButton";
 import useIsMobile from "@/hooks/useIsMobile";
-
-const socials = ["Twitter", "Instagram", "Facebook"];
+import { socialLinks } from "@/lib/data";
 
 type Variant = "socials" | "map";
 
@@ -31,9 +30,9 @@ const OurStory = ({ variant = "socials", className }: OurStoryProps) => {
           {variant === "socials" ? (
             <div className="flex flex-col gap-2 items-start">
               <div className="inline-flex lg:flex-col gap-2 flex-wrap">
-                {socials.map((social: string) => (
-                  <CustomButton key={social} size={isMobile ? "sm" : "md"}>
-                    {social}
+                {socialLinks.slice(0, 3).map((social) => (
+                  <CustomButton key={social.name} size={isMobile ? "sm" : "md"}>
+                    {social.name}
                   </CustomButton>
                 ))}
               </div>
