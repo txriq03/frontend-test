@@ -15,7 +15,7 @@ const Navbar = () => {
     <HeroBar
       position="sticky"
       classNames={{
-        base: "fixed top-0",
+        base: "fixed top-0 bg-transparent text-white",
         wrapper: "max-w-[1500px] mx-auto",
       }}
       isBlurred={false}
@@ -37,7 +37,12 @@ const Navbar = () => {
       </NavbarContent>
 
       <NavbarContent justify="end">
-        <Button as={Link} href="#" className="font-bold" variant="light">
+        <Button
+          as={Link}
+          href="#"
+          className="font-bold text-white"
+          variant="light"
+        >
           Contact Us
           <FaPhoneAlt />
         </Button>
