@@ -31,6 +31,7 @@ const Navbar = () => {
         <NavbarMenuToggle className="sm:hidden" />
         <NavbarBrand>
           <Image
+            alt="Logo"
             src={"/assets/svg/izza.svg"}
             width={70}
             radius="none"

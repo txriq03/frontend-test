@@ -56,6 +56,7 @@ const OurStory = ({ variant = "socials", className }: OurStoryProps) => {
         {/* Image */}
         <div className="flex-1/2">
           <Image
+            alt="Sign post image"
             src={"/assets/img/asignpostimage.jpg"}
             radius="none"
             className="w-full"

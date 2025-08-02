@@ -10,6 +10,7 @@ const Footer = () => {
         <div className="flex flex-col justify-between gap-10 flex-1/2">
           <div>
             <Image
+              alt="Logo"
               src={"/assets/svg/izza.svg"}
               className="invert"
               radius="none"

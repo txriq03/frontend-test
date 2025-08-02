@@ -20,6 +20,7 @@ const ExclusiveOffer = () => {
 
         <div className="">
           <Image
+            alt="Pizza"
             src={"/assets/img/apizzaimage.jpg"}
             radius="none"
             className="object-cover max-h-[300px] max-sm:hidden"

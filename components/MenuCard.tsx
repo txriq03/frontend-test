@@ -20,6 +20,7 @@ const MenuCard = ({
     <div className=" w-full sm:max-w-[300px] flex sm:flex-col bg-white">
       <div className="flex-1/2">
         <Image
+          alt={name}
           src={imageUrl}
           className="object-cover w-full h-full"
           radius="none"
