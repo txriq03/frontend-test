@@ -16,31 +16,34 @@ const MenuCard = ({
   showButton = false,
 }: MenuCardProps) => {
   return (
-    <section className="w-[300px] bg-white">
-      <Image
-        src={imageUrl}
-        height={300}
-        className="object-cover"
-        radius="none"
-      />
+    <div className=" w-full sm:max-w-[300px] flex sm:flex-col bg-white">
+      <div className="flex-1/2">
+        <Image
+          src={imageUrl}
+          className="object-cover w-full h-full"
+          radius="none"
+        />
+      </div>
 
       {/* Text */}
-      <div className="flex flex-col px-4 items-start">
+      <div className="flex flex-col px-4 items-start flex-1/2">
         <p className="font-bold text-lg py-5">{name}</p>
-        <p className="text-sm p-0">{description}</p>
+        <p className="max-[400px]:text-[0.7rem] text-sm  mb-2 max-[380px]:line-clamp-3">
+          {description}
+        </p>
 
         {showButton && (
           <Button
             variant="bordered"
             radius="none"
             size="sm"
-            className="font-bold align-left my-2 border-neutral-500"
+            className="font-bold align-left mb-2 border-neutral-500"
           >
             Full article
           </Button>
         )}
       </div>
-    </section>
+    </div>
   );
 };
 

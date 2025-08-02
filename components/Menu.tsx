@@ -32,18 +32,18 @@ const menuOptions: MenuOption[] = [
 
 const Menu = () => {
   return (
-    <div className="bg-secondary pt-25 pb-15 flex items-center flex-col gap-5 ">
+    <section className="bg-secondary pt-25 pb-15 flex items-center flex-col gap-5 px-2 ">
       <p className="text-lg font-bold">Menu</p>
 
       {/* Tabs */}
-      <div className="flex gap-7">
+      <div className="flex gap-3 md:gap-7 flex-wrap justify-center">
         <Chip name="Pizza" />
         <Chip name="Calzone" />
         <Chip name="Dessert" />
         <Chip name="Drinks" />
       </div>
 
-      <div className="flex gap-3">
+      <div className="flex flex-col sm:flex-row gap-2 sm:gap-3">
         {menuOptions.map((option: MenuOption) => (
           <MenuCard
             key={option.name}
@@ -54,7 +54,7 @@ const Menu = () => {
           />
         ))}
       </div>
-    </div>
+    </section>
   );
 };
 
